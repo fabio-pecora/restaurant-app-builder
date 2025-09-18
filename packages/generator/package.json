@@ -1,0 +1,7 @@
+{
+  "name": "restaurant-app-factory-generator",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": { "fs-extra": "11.2.0" }
+}

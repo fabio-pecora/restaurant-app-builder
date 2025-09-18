@@ -1,0 +1,33 @@
+{
+  "slug": "da-marco",
+  "config": {
+    "name": "Da Marco",
+    "homepageText": "Benvenuti",
+    "aboutText": "Siamo una famiglia con passione per la cucina.",
+    "template": "gold-elegant",
+    "menu": [
+      {
+        "title": "Antipasti",
+        "items": [
+          {
+            "name": "Bruschetta",
+            "price": "6.50"
+          },
+          {
+            "name": "Nuovo piatto",
+            "price": "0.00"
+          }
+        ]
+      },
+      {
+        "title": "Primi",
+        "items": [
+          {
+            "name": "Carbonara",
+            "price": "12.00"
+          }
+        ]
+      }
+    ]
+  }
+}
